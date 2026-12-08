@@ -1,0 +1,4 @@
+node_modules/
+*.log
+.DS_Store
+# extension/dist é versionado de propósito (instalação direta no Chrome)

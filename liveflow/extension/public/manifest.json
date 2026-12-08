@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "LiveFlow – TikTok Live Assistant",
+  "short_name": "LiveFlow",
+  "version": "1.0.0",
+  "description": "Central de controle para lives no TikTok Shop: vídeos, áudios, produtos, playlists e saída para OBS.",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "LiveFlow", "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" } },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["storage", "unlimitedStorage"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; media-src 'self' blob: data:; img-src 'self' blob: data:; connect-src 'self' http://127.0.0.1:* http://localhost:* ws://127.0.0.1:* ws://localhost:*"
+  }
+}

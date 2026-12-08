@@ -1,0 +1,21 @@
+{
+  "name": "liveflow-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LiveFlow Bridge – servidor local que entrega a página de saída para o Browser Source do OBS e retransmite os comandos da extensão em tempo real.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "liveflow-bridge": "server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/bridge.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
